@@ -1,0 +1,9 @@
+# Vulnerable Notes Application - Requirements
+# For OWASP LLM Top 10 Demonstration
+
+flask>=2.3.0
+transformers>=4.43.0
+torch>=2.0.0
+accelerate>=0.24.0
+huggingface_hub>=0.19.0
+python-dotenv>=1.0.0
